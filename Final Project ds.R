@@ -14,15 +14,20 @@ summary(df)
 
 
 
+
 # Data visualization
 
 
 
-#Algorithm 1
+# Algorithm 1 (K-Means)
 
 
 
-#Algorithm 2
+#Algorithm 2 ()
+
+
+
+#Algorithm 2 ()
 
 
 
