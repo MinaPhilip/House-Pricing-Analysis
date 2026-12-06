@@ -5,6 +5,8 @@
 
 #Data frame and data settings
 df <- read.csv("House_Price.csv")
+View(df)
+str(df)
 head(df)
 summary(df)
 
@@ -12,9 +14,17 @@ summary(df)
 
 #Data Cleaning
 
+duplicated(df)
 
+sum(duplicated(df))
 
+which(duplicated(df))
 
+df <- df[!duplicated(df),]
+
+sum(duplicated(df))
+
+sum(is.na(df))
 
 # Data visualization
 
@@ -63,5 +73,5 @@ head(df)
 
 
 
->>>>>>> c216377e0ce23f7b34045f9eb7a4d23da430d82a
+
 #GUI
