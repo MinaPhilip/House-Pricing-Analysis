@@ -20,7 +20,7 @@ sum(duplicated(df))
 
 which(duplicated(df))
 
-df <- df[!duplicated(df),]
+clean_df <- df[!duplicated(df),]
 
 sum(duplicated(df))
 
