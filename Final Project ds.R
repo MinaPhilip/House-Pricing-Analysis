@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Our Final project Data Science
 # Data analysis for house sales data
 
@@ -33,7 +33,7 @@ summary(df)
 
 
 
-=======
+
 # Our Final project Data Science
 # Data analysis for house sales data
 
@@ -63,5 +63,5 @@ head(df)
 
 
 
->>>>>>> c216377e0ce23f7b34045f9eb7a4d23da430d82a
+
 #GUI
