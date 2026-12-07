@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Our Final project Data Science
 # Data analysis for house sales data
 
@@ -14,6 +14,7 @@ summary(df)
 
 #Data Cleaning
 
+# Youssef Afify's part
 duplicated(df)
 
 sum(duplicated(df))
@@ -65,6 +66,7 @@ print(before)
 print(after)
 
 cat("Rows Removed:", before - after)
+
 # Data visualization
 
 
