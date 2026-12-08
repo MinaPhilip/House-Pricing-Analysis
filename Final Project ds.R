@@ -143,7 +143,43 @@ barplot(height = summary_df$mean_price,
 
 
 
+
 #Algorithm 3 ()
+
+#Algorithm 2 ()
+
+
+
+
+
+# Our Final project Data Science
+# Data analysis for house sales data
+
+
+#Data frame and data settings
+df <- read.csv("House_Price.csv")
+head(df)
+summary(df)
+
+
+
+#Data Cleaning
+head(df)
+
+
+
+# Data visualization
+
+
+
+# Algorithm 1 (K-Means)
+
+
+
+#Algorithm 2 ()
+
+
+
 
 
 
