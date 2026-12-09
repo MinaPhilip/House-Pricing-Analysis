@@ -14,6 +14,7 @@ summary(df)
 
 #Data Cleaning
 
+# Youssef Afify's part
 duplicated(df)
 
 sum(duplicated(df))
@@ -29,8 +30,6 @@ sum(is.na(df))
 
 # Mina's part
 
-box1 <- boxplot(clean_df$Price, plot = FALSE)
-out1 <- which(clean_df$Price %in% box1$out)
 
 box2 <- boxplot(clean_df$Bedrooms, plot = FALSE)
 out2 <- which(clean_df$Bedrooms %in% box2$out)
@@ -55,7 +54,7 @@ out8 <- which(clean_df$Year_Built %in% box8$out)
 
 before <- nrow(clean_df)
 
-out <- unique(c(out1, out2, out3, out4,
+out <- unique(c(out2, out3, out4,
                 out5, out6, out7, out8))
 
 clean_df <- clean_df[-out, ]
@@ -66,6 +65,110 @@ print(before)
 print(after)
 
 cat("Rows Removed:", before - after)
+<<<<<<< HEAD
+=======
+
+
+# Data visualization
+
+#Youssef Hossam's part
+
+
+
+
+
+# Youssef Hesham's part
+par( x = clean_df$Living_Area , y = clean_df$Price ,
+      main = "Living Area vs. Price" , xlab = "Living Area",
+      ylab = "Price" , col="red"
+      )
+
+
+
+
+par(mfrow=c(3,2))
+plot( x = clean_df$Bedrooms , y = clean_df$Price ,
+      main = "Bedrooms vs. Price" , xlab = "Bedrooms",
+      ylab = "Price" , col="blue"
+)
+plot( x = clean_df$Bathrooms , y = clean_df$Price ,
+      main = "Bathrooms vs. Price" , xlab = "Bathrooms",
+      ylab = "Price" , col="skyblue"
+)
+plot( x = clean_df$Living_Area , y = clean_df$Price ,
+      main = "Living Area vs. Price" , xlab = "Living Area",
+      ylab = "Price" , col="green"
+)
+plot( x = clean_df$Floors , y = clean_df$Price ,
+      main = "Floors vs. Price" , xlab = "Floors",
+      ylab = "Price" , col="yellow"
+)
+plot( x = clean_df$Condition , y = clean_df$Price ,
+      main = "Condition vs. Price" , xlab = "Living Area",
+      ylab = "Price" , col="orange"
+)
+plot( x = 2026 - clean_df$Year_Built , y = clean_df$Price ,
+      main = "Construction Period vs. Price" , xlab = "Construciton period",
+      ylab = "Price" , col="red"
+)
+
+
+
+library(dplyr)
+  summary_df <- clean_df %>%
+  mutate(period = 2026 - Year_Built) %>%
+  group_by(period) %>%
+  summarise(mean_price = mean(Price, na.rm = TRUE)) %>%
+  arrange(period)
+
+barplot(height = summary_df$mean_price,
+        name =  summary_df$period,
+        col = "skyblue" ,
+        main = "Prices Vary by Construction period" ,
+        xlab = "Construction period" ,
+        ylab = "Price"
+        )
+
+
+
+
+
+
+
+
+
+# Algorithm 1 (K-Means)
+
+
+
+#Algorithm 2 ()
+
+
+
+
+#Algorithm 3 ()
+
+#Algorithm 2 ()
+
+
+
+
+
+# Our Final project Data Science
+# Data analysis for house sales data
+
+
+#Data frame and data settings
+df <- read.csv("House_Price.csv")
+head(df)
+summary(df)
+
+
+
+#Data Cleaning
+head(df)
+
+>>>>>>> e9084d5c1ebbf6e77a65a9deb1b7af295a0d97b0
 
 
 # Data visualization
@@ -81,6 +184,7 @@ sss
 
 
 #Algorithm 3 (Decision Tree)
+
 
 
 
