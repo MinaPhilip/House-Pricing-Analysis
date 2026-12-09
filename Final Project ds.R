@@ -4,12 +4,12 @@
 
 
 #Data frame and data settings
+
 df <- read.csv("House_Price.csv")
 View(df)
 str(df)
 head(df)
 summary(df)
-
 
 
 #Data Cleaning
@@ -25,6 +25,7 @@ clean_df <- df[!duplicated(df),]
 sum(duplicated(df))
 
 sum(is.na(df))
+
 
 # Mina's part
 
@@ -65,38 +66,6 @@ print(before)
 print(after)
 
 cat("Rows Removed:", before - after)
-# Data visualization
-
-
-
-# Algorithm 1 (K-Means)
-
-
-
-#Algorithm 2 ()
-
-
-
-#Algorithm 2 ()
-
-
-
-
-
-# Our Final project Data Science
-# Data analysis for house sales data
-
-
-#Data frame and data settings
-df <- read.csv("House_Price.csv")
-head(df)
-summary(df)
-
-
-
-#Data Cleaning
-head(df)
-
 
 
 # Data visualization
@@ -105,11 +74,13 @@ head(df)
 
 # Algorithm 1 (K-Means)
 
+sss
+
+#Algorithm 2 (Apriori)
 
 
-#Algorithm 2 ()
 
-
+#Algorithm 3 (Decision Tree)
 
 
 
